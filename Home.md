@@ -6,4 +6,8 @@
 
 ![](https://estaticos.elperiodico.com/resources/jpg/8/0/1508944902708.jpg)
 
+[Don't Women](https://github.com/BakemonShi/WikiEjer/wiki/Don't-Women)
+
 [Anime](https://github.com/BakemonShi/WikiEjer/wiki/Top-Anime)
+
+[Don't men](https://github.com/BakemonShi/WikiEjer/wiki)
