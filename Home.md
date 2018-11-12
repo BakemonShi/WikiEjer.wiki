@@ -6,4 +6,4 @@
 
 ![](https://estaticos.elperiodico.com/resources/jpg/8/0/1508944902708.jpg)
 
-[Anime](https://github.com/BakemonShi/WikiEjer/wiki/Top-Anime/_edit)
+[Anime](https://github.com/BakemonShi/WikiEjer/wiki/Top-Anime)
